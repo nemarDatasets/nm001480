@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Seger, Sarah": {
+      "orcid": "0000-0001-8196-6461",
+      "affiliations": [
+        {
+          "name": "University of Texas Southwestern"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.16414853",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001480",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001480",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.16414852",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "title": "Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "4.84 GB (63 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracranial EEG (iEEG) recordings from 31 participants performing an order-memory task, with electrodes in hippocampus, orbitofrontal cortex, and posterior cingulate cortex. The dataset supports analysis of how the precise temporal dynamics of ripple events relate to order memory in hippocampal-cortical circuits. It is a BIDS conversion of a Zenodo release, sampled at 1000 Hz, with about 26 hours of recordings in total.",
+  "methods_description": "Continuous iEEG was recorded over a whole experimental session per participant at 1000 Hz during an order-memory task with encoding and retrieval events. The original per-electrode MAT files were combined into BrainVision float32 runs per subject, and events were derived from the encoding and retrieval event structures.",
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Hippocampus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
+    },
+    {
+      "term": "ripples"
+    },
+    {
+      "term": "order memory"
+    },
+    {
+      "term": "orbitofrontal cortex"
+    },
+    {
+      "term": "posterior cingulate cortex"
+    }
+  ],
+  "source_hash": "1580e33ee5aef2f116bbb4e194c48a3503f87f9388dcf913875048b2286ada92"
+}
