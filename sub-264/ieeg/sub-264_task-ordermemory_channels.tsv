@@ -1,0 +1,11 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+elec1	SEEG	n/a	n/a	n/a	1000.0	n/a	Hippo	good	n/a	release electrode 1 in Hippo.zip (hippocampus)
+elec2	SEEG	n/a	n/a	n/a	1000.0	n/a	Hippo	good	n/a	release electrode 2 in Hippo.zip (hippocampus)
+elec55	SEEG	n/a	n/a	n/a	1000.0	n/a	Hippo	good	n/a	release electrode 55 in Hippo.zip (hippocampus)
+elec56	SEEG	n/a	n/a	n/a	1000.0	n/a	Hippo	good	n/a	release electrode 56 in Hippo.zip (hippocampus)
+elec75	SEEG	n/a	n/a	n/a	1000.0	n/a	PCC	good	n/a	release electrode 75 in PCC.zip (posterior cingulate cortex)
+elec76	SEEG	n/a	n/a	n/a	1000.0	n/a	PCC	good	n/a	release electrode 76 in PCC.zip (posterior cingulate cortex)
+elec95	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 95 in OFC.zip (orbitofrontal cortex)
+elec100	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 100 in OFC.zip (orbitofrontal cortex)
+elec173	SEEG	n/a	n/a	n/a	1000.0	n/a	Hippo	good	n/a	release electrode 173 in Hippo.zip (hippocampus)
+elec174	SEEG	n/a	n/a	n/a	1000.0	n/a	Hippo	good	n/a	release electrode 174 in Hippo.zip (hippocampus)

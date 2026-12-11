@@ -1,0 +1,31 @@
+{
+  "Name": "Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Seger, Sarah"
+  ],
+  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.16414853 (Seger S, 2025) and Seger et al., 'Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits'.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.16414853",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595444/"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/16414853",
+      "DOI": "10.5281/zenodo.16414853",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "dep1023_conv.py",
+      "Description": "Per-electrode EEG_SESSION vectors combined per subject into BrainVision float32 runs; release MAT files kept in sourcedata/. Code in code/."
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "UT Southwestern Medical Center Institutional Review Board; written informed consent from all participants (Seger et al. 2025, PNAS, PMC12595444)."
+  ]
+}

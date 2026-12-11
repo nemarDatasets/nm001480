@@ -1,0 +1,50 @@
+# Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits
+
+## What this dataset is
+
+BIDS (raw) iEEG dataset: Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits. This deposit contains 31 participant(s); 31 iEEG recording(s); task(s): ordermemory. Source record: https://zenodo.org/records/16414853.
+NEMAR BIDS release of Zenodo record 10.5281/zenodo.16414853 (concept 10.5281/zenodo.16414852): iEEG recordings in hippocampus, OFC, and PCC during an order-memory task (Seger et al., 2025). The record is openly released under the licence quoted below.
+
+
+## Citation and contact
+
+Seger, Sarah. "Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits". https://zenodo.org/records/16414853. This deposit is a preserving BIDS structure BIDS conversion of that release.
+
+## Source and licence
+- Zenodo: Sarah Seger, "Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits"
+  (2025), doi:10.5281/zenodo.16414853 (concept record 10.5281/zenodo.16414852). Licence stated by the record: "Creative Commons
+  Attribution 4.0 International" (CC-BY-4.0).
+- Record text: "This dataset contains intra-cranial EEG (iEEG) recordings related to the paper ... Each '.mat' file has the
+  data for a single electrode. The name of the file gives the subject ID number and the specific electrode number ...
+  'EEG_SESSION': contains the raw EEG over the entire experimental session (sampled at 1000 Hz)."
+
+## Contents
+- 31 subjects (`sub-<N>` = release `subj_<N>`), one continuous session each (31 runs), 26.10 h in total.
+- Values: float32 (each value equals the float32 cast of the release float64 value, checked for every channel). The release
+  values are float64 that are not multiples of an ADC step, so some processing (for example re-referencing or rescaling) was
+  probably applied before release, although the record calls them raw; units and reference are not stated (`n/a`). The
+- `events.tsv`: every row of the release event structures (`encoding_itemLevel`, `encoding_listLevel`,
+  `retrieval_listLevel`), onset = (start_offset - 1) / 1000 s. The structures are identical in all electrode files of a
+  subject. Note: `code/conversion_report.json` shows `events_identical_across_electrodes: false` for 7 subjects
+  (sub-229, sub-235, sub-289, sub-295, sub-297, sub-301, sub-320);
+  that flag is an artefact of the conversion check, which compared event values containing NaN (NaN != NaN).
+  A repr comparison found the event structures identical in 93 of 93 electrode files of these subjects
+  (see `events_identity_note` in that file); events.tsv is correct.
+- Electrodes: no coordinates in the release (x, y, z = n/a); region from the zip file.
+
+## Ethics
+
+UT Southwestern Medical Center Institutional Review Board; written informed consent from all participants (Seger et al. 2025, PNAS, PMC12595444).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the Creative Commons Attribution 4.0 International licence explicitly declared on Zenodo record 10.5281/zenodo.16414853).
+- Ethics approvals recorded in dataset_description.json: UT Southwestern Medical Center Institutional Review Board; written informed consent from all participants (Seger et al. 2025, PNAS, PMC12595444).
+
+## At a glance
+
+- 31 participant(s); task(s): ordermemory (conversion is preserving BIDS structure; details in Conversion below).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `raw`) using dep1023_conv.py preserving BIDS structure. Sidecar sampling frequency: 1000.0 Hz.

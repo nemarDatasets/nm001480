@@ -1,0 +1,14 @@
+{
+  "TaskName": "ordermemory",
+  "TaskDescription": "List-learning order-memory task (Seger et al. 2025, 'Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits'): items encoded in lists (structured or scrambled condition) and later recalled; event windows from the release event structures",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "not stated in the release",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "intracranial electrodes implanted for epilepsy monitoring; the release gives only the electrodes in hippocampus, orbitofrontal cortex and posterior cingulate cortex",
+  "SEEGChannelCount": 11,
+  "ECOGChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 2381.159
+}

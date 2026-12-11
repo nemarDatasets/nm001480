@@ -1,0 +1,4 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+elec65	SEEG	n/a	n/a	n/a	1000.0	n/a	PCC	good	n/a	release electrode 65 in PCC.zip (posterior cingulate cortex)
+elec66	SEEG	n/a	n/a	n/a	1000.0	n/a	PCC	good	n/a	release electrode 66 in PCC.zip (posterior cingulate cortex)
+elec67	SEEG	n/a	n/a	n/a	1000.0	n/a	PCC	good	n/a	release electrode 67 in PCC.zip (posterior cingulate cortex)

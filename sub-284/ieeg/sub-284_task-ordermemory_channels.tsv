@@ -1,0 +1,13 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+elec97	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 97 in OFC.zip (orbitofrontal cortex)
+elec98	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 98 in OFC.zip (orbitofrontal cortex)
+elec99	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 99 in OFC.zip (orbitofrontal cortex)
+elec100	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 100 in OFC.zip (orbitofrontal cortex)
+elec101	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 101 in OFC.zip (orbitofrontal cortex)
+elec102	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 102 in OFC.zip (orbitofrontal cortex)
+elec103	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 103 in OFC.zip (orbitofrontal cortex)
+elec105	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 105 in OFC.zip (orbitofrontal cortex)
+elec106	SEEG	n/a	n/a	n/a	1000.0	n/a	OFC	good	n/a	release electrode 106 in OFC.zip (orbitofrontal cortex)
+elec149	SEEG	n/a	n/a	n/a	1000.0	n/a	PCC	good	n/a	release electrode 149 in PCC.zip (posterior cingulate cortex)
+elec150	SEEG	n/a	n/a	n/a	1000.0	n/a	PCC	good	n/a	release electrode 150 in PCC.zip (posterior cingulate cortex)
+elec168	SEEG	n/a	n/a	n/a	1000.0	n/a	Hippo	good	n/a	release electrode 168 in Hippo.zip (hippocampus)

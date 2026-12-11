@@ -1,0 +1,6 @@
+{
+  "SpatialReference": "none: the release has no electrode coordinates",
+  "region_release": {
+    "Description": "region of the release zip file holding this electrode"
+  }
+}

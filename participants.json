@@ -1,0 +1,8 @@
+{
+  "release_id": {
+    "Description": "subject code in the release file names"
+  },
+  "n_electrodes": {
+    "Description": "number of electrode files of this subject in the release (Hippo + OFC + PCC)"
+  }
+}

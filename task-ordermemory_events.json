@@ -1,0 +1,46 @@
+{
+  "trial_type": {
+    "Levels": {
+      "encoding_item": "one item at encoding (release encoding_itemLevel)",
+      "encoding_list": "one list at encoding (release encoding_listLevel)",
+      "retrieval_list": "one list at retrieval (release retrieval_listLevel)",
+      "retrieval_item": "one item at retrieval (release retrieval_itemLevel, when present)"
+    },
+    "LongName": "Event category",
+    "Description": "Primary categorisation of each event: the name or label of the event as stored in the source marker or annotation."
+  },
+  "list": {
+    "Description": "release field list"
+  },
+  "item": {
+    "Description": "release field item (the presented word)"
+  },
+  "serialpos": {
+    "Description": "serial position of the item at encoding (release)"
+  },
+  "decode_serialpos": {
+    "Description": "serial position of the item at retrieval (release)"
+  },
+  "condition": {
+    "Description": "behavioural classification of the item, or of all items of the list joined with | (release field condition)"
+  },
+  "start_offset": {
+    "Description": "release start_offset: sample of EEG_SESSION where the event begins (1-based, MATLAB); onset = (start_offset - 1) / 1000"
+  },
+  "end_offset": {
+    "Description": "release end_offset: sample where the event ends; duration = (end_offset - start_offset) / 1000"
+  },
+  "num_correct": {
+    "Description": "release numCorrect: number of items of the list classified as correct (list-level rows)"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event (measured from onset) in seconds. Must be zero, positive, or n/a if unavailable. A zero value indicates an impulse event.",
+    "Units": "s"
+  },
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding recording file. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  }
+}
