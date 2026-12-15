@@ -24,8 +24,8 @@
       "Description": "Per-electrode EEG_SESSION vectors (1000 Hz) from Zenodo record 10.5281/zenodo.16414853 combined per subject into BrainVision float32 iEEG runs with sample-aligned events, channels, and electrodes tables. Upstream raw MAT files and conversion scripts are not bundled in this BIDS release (neither sourcedata/ nor code/ is included)."
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
-    "UT Southwestern Medical Center Institutional Review Board; written informed consent from all participants (Seger et al. 2025, PNAS, PMC12595444)."
+    "The study was approved by the UTSW Institutional Review Board, and all participants gave informed consent prior to their involvement."
   ]
 }
