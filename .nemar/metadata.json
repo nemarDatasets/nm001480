@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits",
-  "description": "Intracranial (stereo-EEG) recordings from 31 epilepsy patients performing a verbal order memory task with word-list encoding and retrieval. Recordings from hippocampus, orbitofrontal cortex, and posterior cingulate cortex are provided as continuous 1000 Hz sessions with item- and list-level event tables. The data support analyses of how the precise timing of ripple events relates to order memory in hippocampal-cortical circuits.",
-  "methods_description": "Continuous session-wide iEEG was sampled at 1000 Hz from implanted depth electrodes during encoding and retrieval of word lists. Per-electrode vectors from the Zenodo deposit were combined per subject into BrainVision float32 runs with sample-aligned events, channels, and electrodes tables. Participants gave written informed consent under UT Southwestern IRB approval.",
+  "description": "Intracranial EEG (stereo-EEG) recordings from 31 participants performing an order memory task with word-list encoding and retrieval. Electrodes were located in the hippocampus, orbitofrontal cortex, and posterior cingulate cortex. The dataset supports analysis of ripple event timing in hippocampal-cortical circuits and its relation to order memory. It is a BIDS conversion of the Zenodo deposit, with continuous 1000 Hz recordings and item-level and list-level event tables.",
+  "methods_description": "Continuous session-wide iEEG sampled at 1000 Hz was recorded from implanted depth electrodes during a list-learning order memory task. Per-electrode vectors were combined per subject into BrainVision float32 runs. Events include encoding items, encoding lists, and retrieval lists, with sample-accurate onsets and durations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,26 +24,26 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "Hippocampus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
-    },
-    {
-      "term": "sharp wave ripples"
+      "term": "ripples"
     },
     {
       "term": "order memory"
     },
     {
-      "term": "episodic memory"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH"
+      "term": "Hippocampus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
       "term": "Memory",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+    },
+    {
+      "term": "orbitofrontal cortex"
+    },
+    {
+      "term": "posterior cingulate cortex"
     }
   ],
   "related_identifiers": [
@@ -86,5 +86,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0f486e9f99971ea1f6a0d2575f8199a7c246aaf95326ffe184eda448ccd06b7d"
+  "source_hash": "580f2aff907f7a047f98b7c1af0209244adeb5881e244f48a277f439ad05732b"
 }
