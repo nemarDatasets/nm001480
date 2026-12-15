@@ -1,2 +1,6 @@
+1.0.1	2026-12-15
+  - Documented kept event structures and exact sample-offset timing verification across all 31 subjects (including the 7 subjects across 93 electrode files with NaN/n/a decode_serialpos values) directly in README without relying on an external conversion report.
+  - Corrected GeneratedBy in dataset_description.json and README to state accurately that sourcedata/ and code/ directories are not included in this BIDS release.
+
 1.0.0	2026-12-15
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.

@@ -21,10 +21,10 @@
   "GeneratedBy": [
     {
       "Name": "dep1023_conv.py",
-      "Description": "Per-electrode EEG_SESSION vectors combined per subject into BrainVision float32 runs; release MAT files kept in sourcedata/. Code in code/."
+      "Description": "Per-electrode EEG_SESSION vectors (1000 Hz) from Zenodo record 10.5281/zenodo.16414853 combined per subject into BrainVision float32 iEEG runs with sample-aligned events, channels, and electrodes tables. Upstream raw MAT files and conversion scripts are not bundled in this BIDS release (neither sourcedata/ nor code/ is included)."
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "UT Southwestern Medical Center Institutional Review Board; written informed consent from all participants (Seger et al. 2025, PNAS, PMC12595444)."
   ]
