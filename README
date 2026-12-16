@@ -4,7 +4,7 @@
 
 BIDS (`raw`) iEEG dataset: *Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits* (Seger et al., 2025). This release contains 31 participants (`sub-229` through `sub-321`, matching upstream `subj_<N>`), 31 single-session iEEG runs (`task-ordermemory`), 439 total intracranial channels, and 26.10 hours (`93,942.452 s`) of 1000 Hz BrainVision recordings converted from Zenodo record https://zenodo.org/records/16414853 (`10.5281/zenodo.16414853`, concept DOI `10.5281/zenodo.16414852`).
 
-Neither `sourcedata/` nor `code/` directories are included in this BIDS repository; raw upstream per-electrode `.mat` archives remain at the cited Zenodo deposit.
+Neither `upstream source (10.5281/zenodo.16414853, not bundled here) nor `upstream source (10.5281/zenodo.16414853, not bundled here) directories are included in this BIDS repository; raw upstream per-electrode `.mat` archives remain at the cited Zenodo deposit.
 
 ## Citation and contact
 
@@ -37,4 +37,4 @@ Seger, Sarah (2025). *Precise temporal dynamics of ripple events support order m
 
 ## Conversion summary
 
-Converted to BIDS iEEG (`DatasetType`: `raw`) from Zenodo record `10.5281/zenodo.16414853` using `dep1023_conv.py` at 1000.0 Hz sampling frequency (`31` participants, `31` runs, `26.10` h). Upstream raw `.mat` files (`sourcedata/`) and conversion scripts (`code/`) are not bundled in this repository.
+Converted to BIDS iEEG (`DatasetType`: `raw`) from Zenodo record `10.5281/zenodo.16414853` using `dep1023_conv.py` at 1000.0 Hz sampling frequency (`31` participants, `31` runs, `26.10` h). Upstream raw `.mat` files (`upstream source (10.5281/zenodo.16414853, not bundled here) and conversion scripts (`upstream source (10.5281/zenodo.16414853, not bundled here) are not bundled in this repository.
