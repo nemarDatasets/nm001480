@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Precise temporal dynamics of ripple events support order memory in human hippocampal-cortical circuits",
-  "description": "Intracranial EEG (stereo-EEG) recordings from 31 participants performing an order memory task, with electrodes in the hippocampus, orbitofrontal cortex, and posterior cingulate cortex. The dataset supports analysis of how the precise timing of ripple events relates to order memory in hippocampal-cortical circuits. It includes continuous 1000 Hz recordings (439 channels, about 26 hours) and annotated encoding and retrieval list events, converted to BIDS from a Zenodo deposit.",
-  "methods_description": "Continuous session-wide iEEG sampled at 1000 Hz was recorded from implanted depth electrodes while participants performed a list-learning order memory task. Per-electrode vectors from the Zenodo deposit were combined per subject into BrainVision float32 runs. Events cover item-level encoding, list-level encoding, and list-level retrieval windows, with sample-aligned onsets and durations.",
+  "description": "Intracranial EEG (stereo-EEG) recordings from 31 participants performing a word-list order memory task, with electrodes in hippocampus, orbitofrontal cortex, and posterior cingulate cortex. The dataset supports analysis of the temporal dynamics of ripple events in hippocampal-cortical circuits during encoding and retrieval. It includes continuous 1000 Hz recordings (about 26 hours in total) with item-level and list-level event tables, converted to BIDS from a Zenodo deposit.",
+  "methods_description": "Continuous session-wide iEEG sampled at 1000 Hz was recorded from implanted depth electrodes (439 SEEG channels total) during a word-list encoding and retrieval order memory task. Per-electrode upstream MAT files were combined per subject into BrainVision float32 runs with events for encoding items, encoding lists, and retrieval lists.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,15 +24,15 @@
       "term": "stereo-EEG"
     },
     {
+      "term": "Hippocampus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
+    },
+    {
       "term": "ripples"
     },
     {
       "term": "order memory"
-    },
-    {
-      "term": "Hippocampus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
       "term": "episodic memory"
@@ -84,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1d5252aaa58ca3dca62fbb6143730cd3a58c569217263d3e965e53cc7c5720fb"
+  "source_hash": "6cefdf5ef5aa03f72c37b9de92ce2ebd5021034a354a89b3c3a539520300284e"
 }
